@@ -11,6 +11,3 @@ import-gungho:
 	          SOURCE_DIR=$(gungho_source)
 	$Q$(MAKE) $(QUIET_ARG) -f $(LFRIC_BUILD)/extract.mk \
 	          SOURCE_DIR=$(APPS_ROOT_DIR)/science/shared/source
-	$Q$(MAKE) $(QUIET_ARG) -f $(LFRIC_BUILD)/psyclone/psyclone_psykal.mk \
-	          SOURCE_DIR=$(gungho_source) \
-	          OPTIMISATION_PATH=$(OPTIMISATION_PATH)

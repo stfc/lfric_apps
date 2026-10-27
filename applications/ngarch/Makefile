@@ -145,6 +145,11 @@ build: ALWAYS
 	          SOURCE_DIR=source \
 	          META_FILE_DIR=$(META_FILE_DIR)
 	$(call MESSAGE,========================================)
+	$(call MESSAGE,Preprocessing $(PROJECT_NAME))
+	$(call MESSAGE,========================================)
+	$Q$(MAKE) $(QUIET_ARG) -f $(LFRIC_BUILD)/pre_process.mk \
+						SOURCE_DIR=source
+	$(call MESSAGE,========================================)
 	$(call MESSAGE,Preprocess and PSyclone Physics)
 	$(call MESSAGE,========================================)
 # Note depending on site target requirements, either all source or specific source will be affected
