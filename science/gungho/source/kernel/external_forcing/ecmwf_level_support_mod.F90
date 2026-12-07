@@ -17,6 +17,7 @@ module ecmwf_level_support_mod
   ! **************************************************************
 
   ! A(k) parameters for ECMWF half levels
+  !$omp declare target
   real(kind=r_def), parameter :: ak_ec_137(0:137) = [ 0.000000_r_def,                                     &
     2.000365_r_def,     3.102241_r_def,     4.666084_r_def,     6.827977_r_def,     9.746966_r_def,        &
     13.605424_r_def,    18.608931_r_def,    24.985718_r_def,    32.985710_r_def,    42.879242_r_def,        &
@@ -57,6 +58,7 @@ module ecmwf_level_support_mod
   0.000000_r_def,  0.000000_r_def  ]
 
   !  B(k) parameters for ECMWF half levels
+  !$omp declare target
   real(kind=r_def), parameter :: bk_ec_137(0:137) = [                             &
   0.000000_r_def,                                                                  &
   0.000000_r_def, 0.000000_r_def, 0.000000_r_def, 0.000000_r_def, 0.000000_r_def,  &
@@ -103,6 +105,7 @@ module ecmwf_level_support_mod
   ! From level 137 to 50, i.e. the lowest ~20km
   ! **************************************************************
   ! A(k) parameters for ECMWF half levels
+  !$omp declare target
   real(kind=r_def), parameter :: ak_ec_137_50(0:88) = [                                                   &
   !   49
   5452.990723_r_def,  5798.344727_r_def,                                                                   &
@@ -132,6 +135,7 @@ module ecmwf_level_support_mod
   0.000000_r_def,  0.000000_r_def  ]
 
   !  B(k) parameters for ECMWF half levels
+  !$omp declare target
   real(kind=r_def), parameter :: bk_ec_137_50(0:88) = [                           &
   !    46
   0.000000_r_def, 0.000000_r_def,                                                  &
