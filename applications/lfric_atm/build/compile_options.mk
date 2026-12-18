@@ -19,8 +19,8 @@ jules/%.o: private FFLAGS_EXTRA = $(FFLAGS_UM_PHYSICS)
 socrates/%.o: private FFLAGS_EXTRA = $(FFLAGS_UM_PHYSICS)
 # Files in these two directories must not use the UM physics flags,
 # otherwise the results will change.
-socrates/radiance_core/%.o: private FFLAGS_EXTRA =
-socrates/interface_core/%.o: private FFLAGS_EXTRA =
+socrates/src/radiance_core/%.o: private FFLAGS_EXTRA =
+socrates/src/interface_core/%.o: private FFLAGS_EXTRA =
 
 legacy/%.o: private FFLAGS_EXTRA = $(FFLAGS_UM_PHYSICS)
 AC_assimilation/%.o: private FFLAGS_EXTRA = $(FFLAGS_UM_PHYSICS)
